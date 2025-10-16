@@ -1,0 +1,19 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+@import "tailwindcss";
+@plugin "daisyui";
+
+/* Custom styles for enhanced visual appeal */
+.hero {
+  background: linear-gradient(135deg, hsl(var(--p)) 0%, hsl(var(--s)) 100%);
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  transition: all 0.3s ease;
+}
+
+.navbar {
+  backdrop-filter: blur(10px);
+}
